@@ -18,16 +18,16 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@bounda-dev/cloudflare": "^0.3.0",
-    "@bounda-dev/core": "^0.3.0"
+    "@bounda-dev/cloudflare": "^0.5.0",
+    "@bounda-dev/core": "^0.5.0"
   },
   "devDependencies": {
-    "@bounda-dev/cli": "^0.3.0",
-    "@cloudflare/vitest-plugin": "^1.4.6",
-    "@playwright/test": "^1.64.1",
+    "@bounda-dev/cli": "^0.5.0",
+    "@cloudflare/vitest-plugin": "^1.9.0",
+    "@playwright/test": "^1.65.1",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.5",
-    "wrangler": "^4.151.3"
+    "vitest": "^5.1.1",
+    "wrangler": "^4.166.0"
   },
   "cloudflare": {
     "label": "Bounda event sourcing",
@@ -37,6 +37,11 @@
     ],
     "categories": [
       "storage"
-    ]
+    ],
+    "bindings": {
+      "BOUNDA_MASTER_KEY": {
+        "description": "The master key every person's key is wrapped under, so a copy of the database opens none of their data without it: 32 random bytes in base64. Generate one with `openssl rand -base64 32` and keep it; a new one cannot open what the old one wrapped. [Where the keys live](https://docs.bounda.dev/guides/personal-data/#where-the-keys-live)"
+      }
+    }
   }
 }
