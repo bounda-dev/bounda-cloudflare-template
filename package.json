@@ -18,11 +18,11 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@bounda-dev/cloudflare": "^0.5.0",
-    "@bounda-dev/core": "^0.5.0"
+    "@bounda-dev/cloudflare": "^0.6.1",
+    "@bounda-dev/core": "^0.6.1"
   },
   "devDependencies": {
-    "@bounda-dev/cli": "^0.5.0",
+    "@bounda-dev/cli": "^0.6.1",
     "@cloudflare/vitest-plugin": "^1.9.0",
     "@playwright/test": "^1.65.1",
     "typescript": "^7.0.2",
