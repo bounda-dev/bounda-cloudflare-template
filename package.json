@@ -18,14 +18,14 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@bounda-dev/cloudflare": "^0.7.0",
-    "@bounda-dev/core": "^0.7.0"
+    "@bounda-dev/cloudflare": "^0.8.0",
+    "@bounda-dev/core": "^0.8.0"
   },
   "devDependencies": {
-    "@bounda-dev/cli": "^0.7.0",
+    "@bounda-dev/cli": "^0.8.0",
     "@cloudflare/vitest-plugin": "^1.11.3",
     "@playwright/test": "^1.66.0",
-    "typescript": "^7.0.2",
+    "typescript": "~7.0.2",
     "vitest": "^5.1.2",
     "wrangler": "^4.173.1"
   },
@@ -40,7 +40,7 @@
     ],
     "bindings": {
       "BOUNDA_MASTER_KEY": {
-        "description": "The master key every person's key is wrapped under, so a copy of the database opens none of their data without it: 32 random bytes in base64. Generate one with `openssl rand -base64 32` and keep it; a new one cannot open what the old one wrapped. [Where the keys live](https://docs.bounda.dev/guides/personal-data/#where-the-keys-live)"
+        "description": "The master key every person's key is wrapped under, so a copy of the database opens none of their data without it: 32 random bytes in base64. Generate one with `openssl rand -base64 32` and keep it; a new one cannot open what the old one wrapped. [Where the keys live](https://docs.bounda.dev/personal-data/keys/)"
       }
     }
   }
