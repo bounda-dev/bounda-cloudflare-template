@@ -5,7 +5,7 @@ lives in small modules under `app/`, and a file's folder and name are its declar
 
 - **Read the docs of the installed version before writing a module; do not guess the API.** They
   are in `node_modules/@bounda-dev/core/docs/`: start at `README.md`, then
-  `getting-started/core-concepts.md`, and `reference/conventions.md` for what every kind of file
+  `getting-started/core-concepts.md`, and `reference/conventions/index.md` for what every kind of file
   exports; `guides/project-layout.md` and `guides/read-models.md` show each one with an
   example.
 - Every module imports its argument types from `./+types/<same file name>`. Run the `generate`
@@ -13,6 +13,6 @@ lives in small modules under `app/`, and a file's folder and name are its declar
   directory: both are generated.
 - Mark every field of a payload, a process state or a view that can hold text as personal data
   (`personal`, with its category from `bounda.personal-data.ts`), as the person's id (`person`),
-  or as neither (`notPersonal`), or `.bounda/types.ts` does not compile; `guides/personal-data.md`
+  or as neither (`notPersonal`), or `.bounda/types.ts` does not compile; `personal-data/marking.md`
   says how. `bounda personal-data inventory` prints the record of processing activities.
 - Test through commands and queries, as `tests/` does, and run the `test` script.
